@@ -14,7 +14,9 @@ body {
 
 .placeholder {
   box-sizing: border-box;
-  inline-size: min(100%, 65rem);
+  inline-size: 100%;
+  max-inline-size: 65rem;
+  margin-inline: auto;
   padding: clamp(1rem, 4vw, 3rem);
 }
 
