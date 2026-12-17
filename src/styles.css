@@ -16,13 +16,14 @@ body {
 }
 
 .department {
+  --scene-top: clamp(8px, 1.5svh, 20px);
   position: relative;
   isolation: isolate;
   display: flex;
   justify-content: center;
   align-items: flex-start;
   min-block-size: 100svh;
-  padding-block-start: clamp(8px, 1.5svh, 20px);
+  padding-block-start: var(--scene-top);
   overflow: clip;
   background: radial-gradient(ellipse at 28% 55%, #a5a291, transparent 65%),
     linear-gradient(113deg, #8e8c7e 0%, #888576 52%, #797768 100%);
@@ -75,6 +76,8 @@ body {
   position: relative;
   flex: none;
   inline-size: var(--scene-width);
+  /* The fully fed paper ends about 61% of the scene width below its top. */
+  margin-block-start: clamp(-26px, calc(100svh - var(--scene-top) - var(--scene-width) * 0.61 - 41px), 0px);
   margin-block-end: calc(var(--scene-width) * 0.053);
   aspect-ratio: 2720 / 1530;
   container-type: inline-size;
@@ -132,10 +135,6 @@ body {
   background: transparent;
   cursor: pointer;
   touch-action: manipulation;
-}
-
-.machine-key[aria-disabled="true"] {
-  cursor: wait;
 }
 
 .machine-key:focus-visible {
@@ -359,11 +358,12 @@ body {
 
 @media (max-width: 720px) {
   .department {
-    padding-block-start: clamp(76px, 11svh, 110px);
+    --scene-top: clamp(76px, 11svh, 110px);
   }
 
   .scene {
     --scene-width: 194vw;
+    margin-block-start: 0;
     margin-block-end: max(26vw, 116px);
   }
 

@@ -39,4 +39,4 @@ Align overlays to the photographed LCD, PROCESS key and indicator light. The nav
 
 ## Final capture
 
-The eight-second square showcase starts with the ready terminal, follows one PROCESS press, and holds on the stamped receipt. Printing starts after 600 ms, feeds bottom-first for roughly 2.9 seconds, and ends with a burgundy impression.
+The 8.5-second square showcase starts with the pointer beside PROCESS, follows one press, and holds on the stamped receipt. Printing starts after 600 ms, feeds bottom-first for roughly 2.9 seconds, and ends with a burgundy impression.
